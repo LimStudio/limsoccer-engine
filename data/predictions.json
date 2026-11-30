@@ -1,512 +1,8 @@
 {
-  "updated_at": "2026-11-29T12:44:50.116601Z",
-  "today_date": "2026-11-29",
+  "updated_at": "2026-11-30T14:40:45.790085Z",
+  "today_date": "2026-11-30",
   "total_matches": 40,
   "matches": [
-    {
-      "id": 564761,
-      "home": "Valencia CF",
-      "away": "CA Osasuna",
-      "league": "Primera Division",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T13:00:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "Valencia CF Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Valencia CF Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 558509,
-      "home": "US Sassuolo Calcio",
-      "away": "SSC Napoli",
-      "league": "Serie A",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T14:00:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "US Sassuolo Calcio Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving US Sassuolo Calcio Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 559619,
-      "home": "AJ Auxerre",
-      "away": "Olympique de Marseille",
-      "league": "Ligue 1",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T14:00:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "AJ Auxerre Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving AJ Auxerre Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 560660,
-      "home": "Sunderland AFC",
-      "away": "Tottenham Hotspur FC",
-      "league": "Premier League",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T14:05:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 39.3,
-        "draw_prob": 26.1,
-        "away_win_prob": 34.5,
-        "over_25_prob": 49.7,
-        "btts_prob": 53.7,
-        "projected_score": "1-1",
-        "xg_home": 1.38,
-        "xg_away": 1.28
-      },
-      "consensus": {
-        "pick": "Sunderland AFC Win",
-        "confidence": 39.3,
-        "risk_tier": "High-Risk",
-        "fair_odds": 2.54,
-        "market_odds": 2.44,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.38 vs 1.28 goals, giving Sunderland AFC Win a 39.3% probability edge."
-      }
-    },
-    {
-      "id": 560657,
-      "home": "Fulham FC",
-      "away": "AFC Bournemouth",
-      "league": "Premier League",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T14:05:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "Fulham FC Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Fulham FC Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 560661,
-      "home": "Crystal Palace FC",
-      "away": "Hull City AFC",
-      "league": "Premier League",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T14:05:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "Crystal Palace FC Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Crystal Palace FC Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 560659,
-      "home": "Brighton & Hove Albion FC",
-      "away": "Newcastle United FC",
-      "league": "Premier League",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T14:05:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 39.3,
-        "draw_prob": 26.1,
-        "away_win_prob": 34.5,
-        "over_25_prob": 49.7,
-        "btts_prob": 53.7,
-        "projected_score": "1-1",
-        "xg_home": 1.38,
-        "xg_away": 1.28
-      },
-      "consensus": {
-        "pick": "Brighton & Hove Albion FC Win",
-        "confidence": 39.3,
-        "risk_tier": "High-Risk",
-        "fair_odds": 2.54,
-        "market_odds": 2.44,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.38 vs 1.28 goals, giving Brighton & Hove Albion FC Win a 39.3% probability edge."
-      }
-    },
-    {
-      "id": 565873,
-      "home": "SC Freiburg",
-      "away": "RB Leipzig",
-      "league": "Bundesliga",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T14:30:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 39.3,
-        "draw_prob": 26.1,
-        "away_win_prob": 34.5,
-        "over_25_prob": 49.7,
-        "btts_prob": 53.7,
-        "projected_score": "1-1",
-        "xg_home": 1.38,
-        "xg_away": 1.28
-      },
-      "consensus": {
-        "pick": "SC Freiburg Win",
-        "confidence": 39.3,
-        "risk_tier": "High-Risk",
-        "fair_odds": 2.54,
-        "market_odds": 2.44,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.38 vs 1.28 goals, giving SC Freiburg Win a 39.3% probability edge."
-      }
-    },
-    {
-      "id": 564766,
-      "home": "RC Deportivo La Coru\u00f1a",
-      "away": "FC Barcelona",
-      "league": "Primera Division",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T15:15:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 29.5,
-        "draw_prob": 25.7,
-        "away_win_prob": 44.8,
-        "over_25_prob": 49.8,
-        "btts_prob": 53.1,
-        "projected_score": "1-1",
-        "xg_home": 1.17,
-        "xg_away": 1.5
-      },
-      "consensus": {
-        "pick": "FC Barcelona Win",
-        "confidence": 44.8,
-        "risk_tier": "High-Risk",
-        "fair_odds": 2.23,
-        "market_odds": 2.14,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.17 vs 1.5 goals, giving FC Barcelona Win a 44.8% probability edge."
-      }
-    },
-    {
-      "id": 559618,
-      "home": "Toulouse FC",
-      "away": "Stade Rennais FC 1901",
-      "league": "Ligue 1",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T16:15:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "Toulouse FC Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Toulouse FC Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 560654,
-      "home": "Arsenal FC",
-      "away": "Manchester City FC",
-      "league": "Premier League",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T16:30:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 46.1,
-        "draw_prob": 25.6,
-        "away_win_prob": 28.3,
-        "over_25_prob": 49.9,
-        "btts_prob": 52.9,
-        "projected_score": "1-1",
-        "xg_home": 1.53,
-        "xg_away": 1.14
-      },
-      "consensus": {
-        "pick": "Arsenal FC Win",
-        "confidence": 46.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.17,
-        "market_odds": 2.08,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.53 vs 1.14 goals, giving Arsenal FC Win a 46.1% probability edge."
-      }
-    },
-    {
-      "id": 565871,
-      "home": "TSG 1899 Hoffenheim",
-      "away": "FC Augsburg",
-      "league": "Bundesliga",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T16:30:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "TSG 1899 Hoffenheim Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving TSG 1899 Hoffenheim Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 558512,
-      "home": "AS Roma",
-      "away": "AC Monza",
-      "league": "Serie A",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T17:00:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "AS Roma Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving AS Roma Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 564758,
-      "home": "RC Celta de Vigo",
-      "away": "Villarreal CF",
-      "league": "Primera Division",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T17:30:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "RC Celta de Vigo Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving RC Celta de Vigo Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 565872,
-      "home": "Borussia Dortmund",
-      "away": "Bayer 04 Leverkusen",
-      "league": "Bundesliga",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T18:30:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 54.2,
-        "draw_prob": 23.8,
-        "away_win_prob": 22.0,
-        "over_25_prob": 52.1,
-        "btts_prob": 52.0,
-        "projected_score": "1-1",
-        "xg_home": 1.75,
-        "xg_away": 1.01
-      },
-      "consensus": {
-        "pick": "Borussia Dortmund Win",
-        "confidence": 54.2,
-        "risk_tier": "Balanced",
-        "fair_odds": 1.85,
-        "market_odds": 1.78,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving Borussia Dortmund Win a 54.2% probability edge."
-      }
-    },
-    {
-      "id": 558511,
-      "home": "Como 1907",
-      "away": "Juventus FC",
-      "league": "Serie A",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T19:45:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 39.3,
-        "draw_prob": 26.1,
-        "away_win_prob": 34.5,
-        "over_25_prob": 49.7,
-        "btts_prob": 53.7,
-        "projected_score": "1-1",
-        "xg_home": 1.38,
-        "xg_away": 1.28
-      },
-      "consensus": {
-        "pick": "Como 1907 Win",
-        "confidence": 39.3,
-        "risk_tier": "High-Risk",
-        "fair_odds": 2.54,
-        "market_odds": 2.44,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.38 vs 1.28 goals, giving Como 1907 Win a 39.3% probability edge."
-      }
-    },
-    {
-      "id": 559615,
-      "home": "Olympique Lyonnais",
-      "away": "AS Monaco FC",
-      "league": "Ligue 1",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T19:45:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "Olympique Lyonnais Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Olympique Lyonnais Win a 47.1% probability edge."
-      }
-    },
-    {
-      "id": 564764,
-      "home": "Real Sociedad de F\u00fatbol",
-      "away": "Sevilla FC",
-      "league": "Primera Division",
-      "date": "2026-11-29",
-      "kickoff_utc": "2026-11-29T20:00:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "Real Sociedad de F\u00fatbol Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Real Sociedad de F\u00fatbol Win a 47.1% probability edge."
-      }
-    },
     {
       "id": 558516,
       "home": "US Lecce",
@@ -514,7 +10,7 @@
       "league": "Serie A",
       "date": "2026-11-30",
       "kickoff_utc": "2026-11-30T17:30:00Z",
-      "is_today": false,
+      "is_today": true,
       "stats": {
         "home_win_prob": 39.3,
         "draw_prob": 26.1,
@@ -542,7 +38,7 @@
       "league": "Serie A",
       "date": "2026-11-30",
       "kickoff_utc": "2026-11-30T19:45:00Z",
-      "is_today": false,
+      "is_today": true,
       "stats": {
         "home_win_prob": 39.3,
         "draw_prob": 26.1,
@@ -570,7 +66,7 @@
       "league": "Primera Division",
       "date": "2026-11-30",
       "kickoff_utc": "2026-11-30T20:00:00Z",
-      "is_today": false,
+      "is_today": true,
       "stats": {
         "home_win_prob": 47.1,
         "draw_prob": 25.4,
@@ -676,34 +172,6 @@
       }
     },
     {
-      "id": 560665,
-      "home": "Chelsea FC",
-      "away": "Crystal Palace FC",
-      "league": "Premier League",
-      "date": "2026-12-02",
-      "kickoff_utc": "2026-12-02T19:30:00Z",
-      "is_today": false,
-      "stats": {
-        "home_win_prob": 54.2,
-        "draw_prob": 23.8,
-        "away_win_prob": 22.0,
-        "over_25_prob": 52.1,
-        "btts_prob": 52.0,
-        "projected_score": "1-1",
-        "xg_home": 1.75,
-        "xg_away": 1.01
-      },
-      "consensus": {
-        "pick": "Chelsea FC Win",
-        "confidence": 54.2,
-        "risk_tier": "Balanced",
-        "fair_odds": 1.85,
-        "market_odds": 1.78,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving Chelsea FC Win a 54.2% probability edge."
-      }
-    },
-    {
       "id": 560663,
       "home": "Liverpool FC",
       "away": "Sunderland AFC",
@@ -760,12 +228,12 @@
       }
     },
     {
-      "id": 560670,
-      "home": "Newcastle United FC",
-      "away": "Manchester United FC",
+      "id": 560665,
+      "home": "Chelsea FC",
+      "away": "Crystal Palace FC",
       "league": "Premier League",
       "date": "2026-12-02",
-      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
       "is_today": false,
       "stats": {
         "home_win_prob": 54.2,
@@ -778,13 +246,13 @@
         "xg_away": 1.01
       },
       "consensus": {
-        "pick": "Newcastle United FC Win",
+        "pick": "Chelsea FC Win",
         "confidence": 54.2,
         "risk_tier": "Balanced",
         "fair_odds": 1.85,
         "market_odds": 1.78,
         "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving Newcastle United FC Win a 54.2% probability edge."
+        "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving Chelsea FC Win a 54.2% probability edge."
       }
     },
     {
@@ -813,6 +281,34 @@
         "market_odds": 1.78,
         "is_value_bet": false,
         "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving Aston Villa FC Win a 54.2% probability edge."
+      }
+    },
+    {
+      "id": 560670,
+      "home": "Newcastle United FC",
+      "away": "Manchester United FC",
+      "league": "Premier League",
+      "date": "2026-12-02",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 54.2,
+        "draw_prob": 23.8,
+        "away_win_prob": 22.0,
+        "over_25_prob": 52.1,
+        "btts_prob": 52.0,
+        "projected_score": "1-1",
+        "xg_home": 1.75,
+        "xg_away": 1.01
+      },
+      "consensus": {
+        "pick": "Newcastle United FC Win",
+        "confidence": 54.2,
+        "risk_tier": "Balanced",
+        "fair_odds": 1.85,
+        "market_odds": 1.78,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving Newcastle United FC Win a 54.2% probability edge."
       }
     },
     {
@@ -956,34 +452,6 @@
       }
     },
     {
-      "id": 559609,
-      "home": "Toulouse FC",
-      "away": "Paris Saint-Germain FC",
-      "league": "Ligue 1",
-      "date": "2026-12-04",
-      "kickoff_utc": "2026-12-04T19:45:00Z",
-      "is_today": false,
-      "stats": {
-        "home_win_prob": 29.5,
-        "draw_prob": 25.7,
-        "away_win_prob": 44.8,
-        "over_25_prob": 49.8,
-        "btts_prob": 53.1,
-        "projected_score": "1-1",
-        "xg_home": 1.17,
-        "xg_away": 1.5
-      },
-      "consensus": {
-        "pick": "Paris Saint-Germain FC Win",
-        "confidence": 44.8,
-        "risk_tier": "High-Risk",
-        "fair_odds": 2.23,
-        "market_odds": 2.14,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.17 vs 1.5 goals, giving Paris Saint-Germain FC Win a 44.8% probability edge."
-      }
-    },
-    {
       "id": 558502,
       "home": "Bologna FC 1909",
       "away": "AS Roma",
@@ -1009,6 +477,34 @@
         "market_odds": 2.04,
         "is_value_bet": false,
         "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Bologna FC 1909 Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 559609,
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain FC",
+      "league": "Ligue 1",
+      "date": "2026-12-04",
+      "kickoff_utc": "2026-12-04T19:45:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 29.5,
+        "draw_prob": 25.7,
+        "away_win_prob": 44.8,
+        "over_25_prob": 49.8,
+        "btts_prob": 53.1,
+        "projected_score": "1-1",
+        "xg_home": 1.17,
+        "xg_away": 1.5
+      },
+      "consensus": {
+        "pick": "Paris Saint-Germain FC Win",
+        "confidence": 44.8,
+        "risk_tier": "High-Risk",
+        "fair_odds": 2.23,
+        "market_odds": 2.14,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.17 vs 1.5 goals, giving Paris Saint-Germain FC Win a 44.8% probability edge."
       }
     },
     {
@@ -1121,6 +617,510 @@
         "market_odds": 2.04,
         "is_value_bet": false,
         "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving AC Monza Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 565881,
+      "home": "SC Freiburg",
+      "away": "TSG 1899 Hoffenheim",
+      "league": "Bundesliga",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "SC Freiburg Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving SC Freiburg Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 565877,
+      "home": "Bayer 04 Leverkusen",
+      "away": "Borussia M\u00f6nchengladbach",
+      "league": "Bundesliga",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Bayer 04 Leverkusen Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Bayer 04 Leverkusen Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 565883,
+      "home": "FC Augsburg",
+      "away": "1. FC K\u00f6ln",
+      "league": "Bundesliga",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "FC Augsburg Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving FC Augsburg Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 565879,
+      "home": "RB Leipzig",
+      "away": "1. FSV Mainz 05",
+      "league": "Bundesliga",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 54.2,
+        "draw_prob": 23.8,
+        "away_win_prob": 22.0,
+        "over_25_prob": 52.1,
+        "btts_prob": 52.0,
+        "projected_score": "1-1",
+        "xg_home": 1.75,
+        "xg_away": 1.01
+      },
+      "consensus": {
+        "pick": "RB Leipzig Win",
+        "confidence": 54.2,
+        "risk_tier": "Balanced",
+        "fair_odds": 1.85,
+        "market_odds": 1.78,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving RB Leipzig Win a 54.2% probability edge."
+      }
+    },
+    {
+      "id": 565875,
+      "home": "1. FC Union Berlin",
+      "away": "Hamburger SV",
+      "league": "Bundesliga",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "1. FC Union Berlin Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving 1. FC Union Berlin Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 560678,
+      "home": "AFC Bournemouth",
+      "away": "Hull City AFC",
+      "league": "Premier League",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "AFC Bournemouth Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving AFC Bournemouth Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 560674,
+      "home": "Leeds United FC",
+      "away": "Ipswich Town FC",
+      "league": "Premier League",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Leeds United FC Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Leeds United FC Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 560673,
+      "home": "Manchester United FC",
+      "away": "Coventry City FC",
+      "league": "Premier League",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Manchester United FC Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Manchester United FC Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 560679,
+      "home": "Aston Villa FC",
+      "away": "Crystal Palace FC",
+      "league": "Premier League",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 54.2,
+        "draw_prob": 23.8,
+        "away_win_prob": 22.0,
+        "over_25_prob": 52.1,
+        "btts_prob": 52.0,
+        "projected_score": "1-1",
+        "xg_home": 1.75,
+        "xg_away": 1.01
+      },
+      "consensus": {
+        "pick": "Aston Villa FC Win",
+        "confidence": 54.2,
+        "risk_tier": "Balanced",
+        "fair_odds": 1.85,
+        "market_odds": 1.78,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving Aston Villa FC Win a 54.2% probability edge."
+      }
+    },
+    {
+      "id": 564777,
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Levante UD",
+      "league": "Primera Division",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T15:15:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Rayo Vallecano de Madrid Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Rayo Vallecano de Madrid Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 559606,
+      "home": "Lille OSC",
+      "away": "AJ Auxerre",
+      "league": "Ligue 1",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T16:15:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Lille OSC Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Lille OSC Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 558501,
+      "home": "Frosinone Calcio",
+      "away": "FC Internazionale Milano",
+      "league": "Serie A",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T17:00:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 29.5,
+        "draw_prob": 25.7,
+        "away_win_prob": 44.8,
+        "over_25_prob": 49.8,
+        "btts_prob": 53.1,
+        "projected_score": "1-1",
+        "xg_home": 1.17,
+        "xg_away": 1.5
+      },
+      "consensus": {
+        "pick": "FC Internazionale Milano Win",
+        "confidence": 44.8,
+        "risk_tier": "High-Risk",
+        "fair_odds": 2.23,
+        "market_odds": 2.14,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.17 vs 1.5 goals, giving FC Internazionale Milano Win a 44.8% probability edge."
+      }
+    },
+    {
+      "id": 560680,
+      "home": "Nottingham Forest FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Nottingham Forest FC Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Nottingham Forest FC Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 564776,
+      "home": "Villarreal CF",
+      "away": "Real Sociedad de F\u00fatbol",
+      "league": "Primera Division",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Villarreal CF Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Villarreal CF Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 565878,
+      "home": "Eintracht Frankfurt",
+      "away": "SV Werder Bremen",
+      "league": "Bundesliga",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Eintracht Frankfurt Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Eintracht Frankfurt Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 559604,
+      "home": "AS Monaco FC",
+      "away": "Angers SCO",
+      "league": "Ligue 1",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "AS Monaco FC Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving AS Monaco FC Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 559610,
+      "home": "RC Strasbourg Alsace",
+      "away": "FC Lorient",
+      "league": "Ligue 1",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "RC Strasbourg Alsace Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving RC Strasbourg Alsace Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 558508,
+      "home": "SSC Napoli",
+      "away": "US Lecce",
+      "league": "Serie A",
+      "date": "2026-12-05",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "SSC Napoli Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving SSC Napoli Win a 47.1% probability edge."
       }
     }
   ]

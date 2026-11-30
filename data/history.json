@@ -1,12 +1,210 @@
 {
   "stats": {
-    "total_picks": 115,
-    "wins": 61,
-    "losses": 54,
-    "win_rate": 53.0,
-    "roi_units": 2.47
+    "total_picks": 133,
+    "wins": 65,
+    "losses": 68,
+    "win_rate": 48.9,
+    "roi_units": -6.87
   },
   "graded_matches": [
+    {
+      "id": "564764",
+      "date": "2026-11-29",
+      "league": "Primera Division",
+      "match": "Real Sociedad de F\u00fatbol vs Sevilla FC",
+      "pick": "Real Sociedad de F\u00fatbol Win",
+      "odds": 2.04,
+      "actual_score": "2-4",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "559615",
+      "date": "2026-11-29",
+      "league": "Ligue 1",
+      "match": "Olympique Lyonnais vs AS Monaco FC",
+      "pick": "Olympique Lyonnais Win",
+      "odds": 2.04,
+      "actual_score": "1-3",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "558511",
+      "date": "2026-11-29",
+      "league": "Serie A",
+      "match": "Como 1907 vs Juventus FC",
+      "pick": "Como 1907 Win",
+      "odds": 2.44,
+      "actual_score": "3-0",
+      "status": "WON",
+      "profit_units": 1.44
+    },
+    {
+      "id": "565872",
+      "date": "2026-11-29",
+      "league": "Bundesliga",
+      "match": "Borussia Dortmund vs Bayer 04 Leverkusen",
+      "pick": "Borussia Dortmund Win",
+      "odds": 1.78,
+      "actual_score": "1-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "564758",
+      "date": "2026-11-29",
+      "league": "Primera Division",
+      "match": "RC Celta de Vigo vs Villarreal CF",
+      "pick": "RC Celta de Vigo Win",
+      "odds": 2.04,
+      "actual_score": "1-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "558512",
+      "date": "2026-11-29",
+      "league": "Serie A",
+      "match": "AS Roma vs AC Monza",
+      "pick": "AS Roma Win",
+      "odds": 2.04,
+      "actual_score": "4-0",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "565871",
+      "date": "2026-11-29",
+      "league": "Bundesliga",
+      "match": "TSG 1899 Hoffenheim vs FC Augsburg",
+      "pick": "TSG 1899 Hoffenheim Win",
+      "odds": 2.04,
+      "actual_score": "0-4",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560654",
+      "date": "2026-11-29",
+      "league": "Premier League",
+      "match": "Arsenal FC vs Manchester City FC",
+      "pick": "Arsenal FC Win",
+      "odds": 2.08,
+      "actual_score": "2-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "559618",
+      "date": "2026-11-29",
+      "league": "Ligue 1",
+      "match": "Toulouse FC vs Stade Rennais FC 1901",
+      "pick": "Toulouse FC Win",
+      "odds": 2.04,
+      "actual_score": "3-2",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "564766",
+      "date": "2026-11-29",
+      "league": "Primera Division",
+      "match": "RC Deportivo La Coru\u00f1a vs FC Barcelona",
+      "pick": "FC Barcelona Win",
+      "odds": 2.14,
+      "actual_score": "1-5",
+      "status": "WON",
+      "profit_units": 1.14
+    },
+    {
+      "id": "565873",
+      "date": "2026-11-29",
+      "league": "Bundesliga",
+      "match": "SC Freiburg vs RB Leipzig",
+      "pick": "SC Freiburg Win",
+      "odds": 2.44,
+      "actual_score": "2-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560659",
+      "date": "2026-11-29",
+      "league": "Premier League",
+      "match": "Brighton & Hove Albion FC vs Newcastle United FC",
+      "pick": "Brighton & Hove Albion FC Win",
+      "odds": 2.44,
+      "actual_score": "0-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560661",
+      "date": "2026-11-29",
+      "league": "Premier League",
+      "match": "Crystal Palace FC vs Hull City AFC",
+      "pick": "Crystal Palace FC Win",
+      "odds": 2.04,
+      "actual_score": "2-3",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560657",
+      "date": "2026-11-29",
+      "league": "Premier League",
+      "match": "Fulham FC vs AFC Bournemouth",
+      "pick": "Fulham FC Win",
+      "odds": 2.04,
+      "actual_score": "1-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560660",
+      "date": "2026-11-29",
+      "league": "Premier League",
+      "match": "Sunderland AFC vs Tottenham Hotspur FC",
+      "pick": "Sunderland AFC Win",
+      "odds": 2.44,
+      "actual_score": "0-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "559619",
+      "date": "2026-11-29",
+      "league": "Ligue 1",
+      "match": "AJ Auxerre vs Olympique de Marseille",
+      "pick": "AJ Auxerre Win",
+      "odds": 2.04,
+      "actual_score": "0-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "558509",
+      "date": "2026-11-29",
+      "league": "Serie A",
+      "match": "US Sassuolo Calcio vs SSC Napoli",
+      "pick": "US Sassuolo Calcio Win",
+      "odds": 2.04,
+      "actual_score": "0-0",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "564761",
+      "date": "2026-11-29",
+      "league": "Primera Division",
+      "match": "Valencia CF vs CA Osasuna",
+      "pick": "Valencia CF Win",
+      "odds": 2.04,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
     {
       "id": "564762",
       "date": "2026-11-28",
@@ -908,138 +1106,6 @@
       "actual_score": "4-0",
       "status": "WON",
       "profit_units": 1.04
-    },
-    {
-      "id": "565862",
-      "date": "2026-11-21",
-      "league": "Bundesliga",
-      "match": "Borussia M\u00f6nchengladbach vs Borussia Dortmund",
-      "pick": "Borussia M\u00f6nchengladbach Win",
-      "odds": 2.44,
-      "actual_score": "0-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "565860",
-      "date": "2026-11-21",
-      "league": "Bundesliga",
-      "match": "SV 07 Elversberg vs SC Freiburg",
-      "pick": "SV 07 Elversberg Win",
-      "odds": 2.04,
-      "actual_score": "0-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "558525",
-      "date": "2026-11-21",
-      "league": "Serie A",
-      "match": "Como 1907 vs Cagliari Calcio",
-      "pick": "Como 1907 Win",
-      "odds": 2.04,
-      "actual_score": "2-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "558528",
-      "date": "2026-11-21",
-      "league": "Serie A",
-      "match": "SS Lazio vs US Lecce",
-      "pick": "SS Lazio Win",
-      "odds": 2.04,
-      "actual_score": "3-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "564755",
-      "date": "2026-11-21",
-      "league": "Primera Division",
-      "match": "Deportivo Alav\u00e9s vs RC Deportivo La Coru\u00f1a",
-      "pick": "Deportivo Alav\u00e9s Win",
-      "odds": 2.04,
-      "actual_score": "3-1",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "560643",
-      "date": "2026-11-21",
-      "league": "Premier League",
-      "match": "Manchester City FC vs Fulham FC",
-      "pick": "Manchester City FC Win",
-      "odds": 1.64,
-      "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "564748",
-      "date": "2026-11-20",
-      "league": "Primera Division",
-      "match": "Athletic Club vs RCD Espanyol de Barcelona",
-      "pick": "Athletic Club Win",
-      "odds": 2.04,
-      "actual_score": "0-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "559622",
-      "date": "2026-11-20",
-      "league": "Ligue 1",
-      "match": "ES Troyes AC vs Le Havre AC",
-      "pick": "ES Troyes AC Win",
-      "odds": 2.04,
-      "actual_score": "3-1",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "565859",
-      "date": "2026-11-20",
-      "league": "Bundesliga",
-      "match": "FC Bayern M\u00fcnchen vs 1. FC K\u00f6ln",
-      "pick": "FC Bayern M\u00fcnchen Win",
-      "odds": 1.64,
-      "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "8991",
-      "date": "2026-11-13",
-      "league": "AFCON Qualifiers",
-      "match": "South Africa vs Kenya",
-      "pick": "South Africa Win",
-      "odds": 1.65,
-      "actual_score": "2-0",
-      "status": "WON",
-      "profit_units": 0.65
-    },
-    {
-      "id": "8992",
-      "date": "2026-11-13",
-      "league": "UEFA Nations League",
-      "match": "Serbia vs Germany",
-      "pick": "Germany Win",
-      "odds": 1.72,
-      "actual_score": "0-2",
-      "status": "WON",
-      "profit_units": 0.72
-    },
-    {
-      "id": "8993",
-      "date": "2026-11-13",
-      "league": "UEFA Nations League",
-      "match": "Netherlands vs Greece",
-      "pick": "Netherlands Win",
-      "odds": 1.55,
-      "actual_score": "2-0",
-      "status": "WON",
-      "profit_units": 0.55
     }
   ]
 }
