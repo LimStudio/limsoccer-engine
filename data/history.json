@@ -1,12 +1,122 @@
 {
   "stats": {
-    "total_picks": 133,
-    "wins": 65,
-    "losses": 68,
-    "win_rate": 48.9,
-    "roi_units": -6.87
+    "total_picks": 143,
+    "wins": 72,
+    "losses": 71,
+    "win_rate": 50.3,
+    "roi_units": -4.47
   },
   "graded_matches": [
+    {
+      "id": "564857",
+      "date": "2026-12-02",
+      "league": "Primera Division",
+      "match": "FC Barcelona vs Club Atl\u00e9tico de Madrid",
+      "pick": "FC Barcelona Win",
+      "odds": 1.64,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 0.64
+    },
+    {
+      "id": "560666",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "match": "Aston Villa FC vs Everton FC",
+      "pick": "Aston Villa FC Win",
+      "odds": 1.78,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 0.78
+    },
+    {
+      "id": "560670",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "match": "Newcastle United FC vs Manchester United FC",
+      "pick": "Newcastle United FC Win",
+      "odds": 1.78,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 0.78
+    },
+    {
+      "id": "560667",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "match": "Brentford FC vs Arsenal FC",
+      "pick": "Arsenal FC Win",
+      "odds": 2.14,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560671",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "match": "AFC Bournemouth vs Brighton & Hove Albion FC",
+      "pick": "AFC Bournemouth Win",
+      "odds": 2.04,
+      "actual_score": "0-0",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560664",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "match": "Hull City AFC vs Nottingham Forest FC",
+      "pick": "Hull City AFC Win",
+      "odds": 2.04,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560663",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "match": "Liverpool FC vs Sunderland AFC",
+      "pick": "Liverpool FC Win",
+      "odds": 1.64,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 0.64
+    },
+    {
+      "id": "560665",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "match": "Chelsea FC vs Crystal Palace FC",
+      "pick": "Chelsea FC Win",
+      "odds": 1.78,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 0.78
+    },
+    {
+      "id": "560669",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "match": "Manchester City FC vs Leeds United FC",
+      "pick": "Manchester City FC Win",
+      "odds": 1.64,
+      "actual_score": "2-0",
+      "status": "WON",
+      "profit_units": 0.64
+    },
+    {
+      "id": "564855",
+      "date": "2026-12-02",
+      "league": "Primera Division",
+      "match": "Real Sociedad de F\u00fatbol vs Real Madrid CF",
+      "pick": "Real Madrid CF Win",
+      "odds": 2.14,
+      "actual_score": "0-4",
+      "status": "WON",
+      "profit_units": 1.14
+    },
     {
       "id": "564764",
       "date": "2026-11-29",
@@ -996,116 +1106,6 @@
       "actual_score": "1-5",
       "status": "LOST",
       "profit_units": -1.0
-    },
-    {
-      "id": "559628",
-      "date": "2026-11-21",
-      "league": "Ligue 1",
-      "match": "OGC Nice vs Paris Saint-Germain FC",
-      "pick": "Paris Saint-Germain FC Win",
-      "odds": 2.14,
-      "actual_score": "2-3",
-      "status": "WON",
-      "profit_units": 1.14
-    },
-    {
-      "id": "564751",
-      "date": "2026-11-21",
-      "league": "Primera Division",
-      "match": "Rayo Vallecano de Madrid vs Valencia CF",
-      "pick": "Rayo Vallecano de Madrid Win",
-      "odds": 2.04,
-      "actual_score": "0-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "560648",
-      "date": "2026-11-21",
-      "league": "Premier League",
-      "match": "Tottenham Hotspur FC vs Ipswich Town FC",
-      "pick": "Tottenham Hotspur FC Win",
-      "odds": 1.78,
-      "actual_score": "2-0",
-      "status": "WON",
-      "profit_units": 0.78
-    },
-    {
-      "id": "560650",
-      "date": "2026-11-21",
-      "league": "Premier League",
-      "match": "Coventry City FC vs Crystal Palace FC",
-      "pick": "Coventry City FC Win",
-      "odds": 2.04,
-      "actual_score": "3-2",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "560644",
-      "date": "2026-11-21",
-      "league": "Premier League",
-      "match": "Aston Villa FC vs Sunderland AFC",
-      "pick": "Aston Villa FC Win",
-      "odds": 1.78,
-      "actual_score": "0-0",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "560647",
-      "date": "2026-11-21",
-      "league": "Premier League",
-      "match": "AFC Bournemouth vs Nottingham Forest FC",
-      "pick": "AFC Bournemouth Win",
-      "odds": 2.04,
-      "actual_score": "2-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "560642",
-      "date": "2026-11-21",
-      "league": "Premier League",
-      "match": "Chelsea FC vs Leeds United FC",
-      "pick": "Chelsea FC Win",
-      "odds": 1.78,
-      "actual_score": "1-4",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "565865",
-      "date": "2026-11-21",
-      "league": "Bundesliga",
-      "match": "Eintracht Frankfurt vs TSG 1899 Hoffenheim",
-      "pick": "Eintracht Frankfurt Win",
-      "odds": 2.04,
-      "actual_score": "1-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "565858",
-      "date": "2026-11-21",
-      "league": "Bundesliga",
-      "match": "1. FC Union Berlin vs RB Leipzig",
-      "pick": "1. FC Union Berlin Win",
-      "odds": 2.44,
-      "actual_score": "1-5",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "565857",
-      "date": "2026-11-21",
-      "league": "Bundesliga",
-      "match": "Bayer 04 Leverkusen vs SC Paderborn 07",
-      "pick": "Bayer 04 Leverkusen Win",
-      "odds": 2.04,
-      "actual_score": "4-0",
-      "status": "WON",
-      "profit_units": 1.04
     }
   ]
 }
