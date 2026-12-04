@@ -1,12 +1,23 @@
 {
   "stats": {
-    "total_picks": 143,
+    "total_picks": 144,
     "wins": 72,
-    "losses": 71,
-    "win_rate": 50.3,
-    "roi_units": -4.47
+    "losses": 72,
+    "win_rate": 50.0,
+    "roi_units": -5.47
   },
   "graded_matches": [
+    {
+      "id": "560662",
+      "date": "2026-12-03",
+      "league": "Premier League",
+      "match": "Tottenham Hotspur FC vs Fulham FC",
+      "pick": "Tottenham Hotspur FC Win",
+      "odds": 1.78,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
     {
       "id": "564857",
       "date": "2026-12-02",
@@ -1093,17 +1104,6 @@
       "pick": "Sevilla FC Win",
       "odds": 2.04,
       "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "558526",
-      "date": "2026-11-21",
-      "league": "Serie A",
-      "match": "Parma Calcio 1913 vs AS Roma",
-      "pick": "Parma Calcio 1913 Win",
-      "odds": 2.04,
-      "actual_score": "1-5",
       "status": "LOST",
       "profit_units": -1.0
     }
