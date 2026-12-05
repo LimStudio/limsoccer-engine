@@ -1,12 +1,56 @@
 {
   "stats": {
-    "total_picks": 144,
-    "wins": 72,
-    "losses": 72,
-    "win_rate": 50.0,
-    "roi_units": -5.47
+    "total_picks": 148,
+    "wins": 75,
+    "losses": 73,
+    "win_rate": 50.7,
+    "roi_units": -3.65
   },
   "graded_matches": [
+    {
+      "id": "564770",
+      "date": "2026-12-04",
+      "league": "Primera Division",
+      "match": "Deportivo Alav\u00e9s vs RCD Espanyol de Barcelona",
+      "pick": "Deportivo Alav\u00e9s Win",
+      "odds": 2.04,
+      "actual_score": "2-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "559609",
+      "date": "2026-12-04",
+      "league": "Ligue 1",
+      "match": "Toulouse FC vs Paris Saint-Germain FC",
+      "pick": "Paris Saint-Germain FC Win",
+      "odds": 2.14,
+      "actual_score": "0-2",
+      "status": "WON",
+      "profit_units": 1.14
+    },
+    {
+      "id": "558502",
+      "date": "2026-12-04",
+      "league": "Serie A",
+      "match": "Bologna FC 1909 vs AS Roma",
+      "pick": "Bologna FC 1909 Win",
+      "odds": 2.04,
+      "actual_score": "1-0",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "565882",
+      "date": "2026-12-04",
+      "league": "Bundesliga",
+      "match": "FC Bayern M\u00fcnchen vs SC Paderborn 07",
+      "pick": "FC Bayern M\u00fcnchen Win",
+      "odds": 1.64,
+      "actual_score": "1-0",
+      "status": "WON",
+      "profit_units": 0.64
+    },
     {
       "id": "560662",
       "date": "2026-12-03",
@@ -1060,50 +1104,6 @@
       "pick": "Lille OSC Win",
       "odds": 2.04,
       "actual_score": "0-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "559621",
-      "date": "2026-11-21",
-      "league": "Ligue 1",
-      "match": "AS Monaco FC vs AJ Auxerre",
-      "pick": "AS Monaco FC Win",
-      "odds": 2.04,
-      "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "565861",
-      "date": "2026-11-21",
-      "league": "Bundesliga",
-      "match": "FC Schalke 04 vs VfB Stuttgart",
-      "pick": "FC Schalke 04 Win",
-      "odds": 2.04,
-      "actual_score": "0-0",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "560651",
-      "date": "2026-11-21",
-      "league": "Premier League",
-      "match": "Newcastle United FC vs Arsenal FC",
-      "pick": "Arsenal FC Win",
-      "odds": 2.52,
-      "actual_score": "2-2",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "564756",
-      "date": "2026-11-21",
-      "league": "Primera Division",
-      "match": "Sevilla FC vs Real Betis Balompi\u00e9",
-      "pick": "Sevilla FC Win",
-      "odds": 2.04,
-      "actual_score": "1-1",
       "status": "LOST",
       "profit_units": -1.0
     }
