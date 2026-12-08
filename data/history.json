@@ -1,12 +1,45 @@
 {
   "stats": {
-    "total_picks": 164,
-    "wins": 81,
+    "total_picks": 167,
+    "wins": 84,
     "losses": 83,
-    "win_rate": 49.4,
-    "roi_units": -7.93
+    "win_rate": 50.3,
+    "roi_units": -4.81
   },
   "graded_matches": [
+    {
+      "id": "564769",
+      "date": "2026-12-07",
+      "league": "Primera Division",
+      "match": "Sevilla FC vs M\u00e1laga CF",
+      "pick": "Sevilla FC Win",
+      "odds": 2.04,
+      "actual_score": "6-1",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "558503",
+      "date": "2026-12-07",
+      "league": "Serie A",
+      "match": "ACF Fiorentina vs Cagliari Calcio",
+      "pick": "ACF Fiorentina Win",
+      "odds": 2.04,
+      "actual_score": "3-1",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "558506",
+      "date": "2026-12-07",
+      "league": "Serie A",
+      "match": "Venezia FC vs US Sassuolo Calcio",
+      "pick": "Venezia FC Win",
+      "odds": 2.04,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 1.04
+    },
     {
       "id": "564771",
       "date": "2026-12-06",
@@ -1073,39 +1106,6 @@
       "actual_score": "4-4",
       "status": "LOST",
       "profit_units": -1.0
-    },
-    {
-      "id": "559629",
-      "date": "2026-11-22",
-      "league": "Ligue 1",
-      "match": "Olympique de Marseille vs Le Mans FC",
-      "pick": "Olympique de Marseille Win",
-      "odds": 2.04,
-      "actual_score": "2-3",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "564752",
-      "date": "2026-11-22",
-      "league": "Primera Division",
-      "match": "CA Osasuna vs M\u00e1laga CF",
-      "pick": "CA Osasuna Win",
-      "odds": 2.04,
-      "actual_score": "1-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "558523",
-      "date": "2026-11-22",
-      "league": "Serie A",
-      "match": "AC Milan vs Frosinone Calcio",
-      "pick": "AC Milan Win",
-      "odds": 1.78,
-      "actual_score": "5-1",
-      "status": "WON",
-      "profit_units": 0.78
     }
   ]
 }
