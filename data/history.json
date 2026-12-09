@@ -1,12 +1,111 @@
 {
   "stats": {
-    "total_picks": 167,
-    "wins": 84,
-    "losses": 83,
-    "win_rate": 50.3,
-    "roi_units": -4.81
+    "total_picks": 176,
+    "wins": 88,
+    "losses": 88,
+    "win_rate": 50.0,
+    "roi_units": -5.61
   },
   "graded_matches": [
+    {
+      "id": "575417",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "FC Bayern M\u00fcnchen vs SK Slavia Praha",
+      "pick": "FC Bayern M\u00fcnchen Win",
+      "odds": 1.64,
+      "actual_score": "3-5",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "575421",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "PAE AEK vs Galatasaray SK",
+      "pick": "PAE AEK Win",
+      "odds": 2.04,
+      "actual_score": "3-3",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "575415",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "FC Barcelona vs Manchester City FC",
+      "pick": "FC Barcelona Win",
+      "odds": 2.08,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 1.08
+    },
+    {
+      "id": "575419",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "AS Roma vs Sporting Clube de Portugal",
+      "pick": "AS Roma Win",
+      "odds": 2.04,
+      "actual_score": "0-0",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "575416",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "Aston Villa FC vs Paris Saint-Germain FC",
+      "pick": "Paris Saint-Germain FC Win",
+      "odds": 2.52,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "575420",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "Manchester United FC vs RB Leipzig",
+      "pick": "Manchester United FC Win",
+      "odds": 2.44,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "575418",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "SSC Napoli vs Club Brugge KV",
+      "pick": "SSC Napoli Win",
+      "odds": 2.04,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "575413",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "Villarreal CF vs Sabah FK",
+      "pick": "Villarreal CF Win",
+      "odds": 2.04,
+      "actual_score": "4-2",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "575414",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "match": "Viking FK vs Feyenoord Rotterdam",
+      "pick": "Viking FK Win",
+      "odds": 2.04,
+      "actual_score": "3-2",
+      "status": "WON",
+      "profit_units": 1.04
+    },
     {
       "id": "564769",
       "date": "2026-12-07",
@@ -1005,105 +1104,6 @@
       "pick": "Manchester City FC Win",
       "odds": 1.64,
       "actual_score": "2-2",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "575402",
-      "date": "2026-11-24",
-      "league": "UEFA Champions League",
-      "match": "RB Leipzig vs Racing Club de Lens",
-      "pick": "RB Leipzig Win",
-      "odds": 1.78,
-      "actual_score": "3-1",
-      "status": "WON",
-      "profit_units": 0.78
-    },
-    {
-      "id": "575400",
-      "date": "2026-11-24",
-      "league": "UEFA Champions League",
-      "match": "Feyenoord Rotterdam vs FC Porto",
-      "pick": "Feyenoord Rotterdam Win",
-      "odds": 2.04,
-      "actual_score": "0-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "575395",
-      "date": "2026-11-24",
-      "league": "UEFA Champions League",
-      "match": "Galatasaray SK vs Aston Villa FC",
-      "pick": "Galatasaray SK Win",
-      "odds": 2.44,
-      "actual_score": "1-0",
-      "status": "WON",
-      "profit_units": 1.44
-    },
-    {
-      "id": "575396",
-      "date": "2026-11-24",
-      "league": "UEFA Champions League",
-      "match": "FK Bod\u00f8/Glimt vs LASK Linz",
-      "pick": "FK Bod\u00f8/Glimt Win",
-      "odds": 2.04,
-      "actual_score": "1-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "564757",
-      "date": "2026-11-23",
-      "league": "Primera Division",
-      "match": "Levante UD vs Elche CF",
-      "pick": "Levante UD Win",
-      "odds": 2.04,
-      "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "560649",
-      "date": "2026-11-23",
-      "league": "Premier League",
-      "match": "Brentford FC vs Everton FC",
-      "pick": "Brentford FC Win",
-      "odds": 2.04,
-      "actual_score": "4-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "558519",
-      "date": "2026-11-23",
-      "league": "Serie A",
-      "match": "AC Monza vs ACF Fiorentina",
-      "pick": "AC Monza Win",
-      "odds": 2.04,
-      "actual_score": "3-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "564753",
-      "date": "2026-11-22",
-      "league": "Primera Division",
-      "match": "Getafe CF vs Club Atl\u00e9tico de Madrid",
-      "pick": "Getafe CF Win",
-      "odds": 2.04,
-      "actual_score": "0-3",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "558520",
-      "date": "2026-11-22",
-      "league": "Serie A",
-      "match": "Atalanta BC vs FC Internazionale Milano",
-      "pick": "FC Internazionale Milano Win",
-      "odds": 2.52,
-      "actual_score": "4-4",
       "status": "LOST",
       "profit_units": -1.0
     }
