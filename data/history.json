@@ -1,12 +1,78 @@
 {
   "stats": {
-    "total_picks": 185,
-    "wins": 89,
-    "losses": 96,
-    "win_rate": 48.1,
-    "roi_units": -12.57
+    "total_picks": 191,
+    "wins": 92,
+    "losses": 99,
+    "win_rate": 48.2,
+    "roi_units": -12.45
   },
   "graded_matches": [
+    {
+      "id": "564785",
+      "date": "2026-12-12",
+      "league": "Primera Division",
+      "match": "Real Betis Balompi\u00e9 vs Real Racing Club de Santander",
+      "pick": "Real Betis Balompi\u00e9 Win",
+      "odds": 2.04,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "559598",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "match": "Stade Brestois 29 vs ES Troyes AC",
+      "pick": "Stade Brestois 29 Win",
+      "odds": 2.04,
+      "actual_score": "0-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "559597",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "match": "Angers SCO vs RC Strasbourg Alsace",
+      "pick": "Angers SCO Win",
+      "odds": 2.04,
+      "actual_score": "1-0",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "558490",
+      "date": "2026-12-12",
+      "league": "Serie A",
+      "match": "Como 1907 vs Bologna FC 1909",
+      "pick": "Como 1907 Win",
+      "odds": 2.04,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "559595",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "match": "OGC Nice vs Racing Club de Lens",
+      "pick": "OGC Nice Win",
+      "odds": 2.04,
+      "actual_score": "1-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "559599",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "match": "Le Havre AC vs Le Mans FC",
+      "pick": "Le Havre AC Win",
+      "odds": 2.04,
+      "actual_score": "2-0",
+      "status": "WON",
+      "profit_units": 1.04
+    },
     {
       "id": "575286",
       "date": "2026-12-09",
@@ -1038,72 +1104,6 @@
       "pick": "Stade Brestois 29 Win",
       "odds": 2.04,
       "actual_score": "1-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "565869",
-      "date": "2026-11-27",
-      "league": "Bundesliga",
-      "match": "SV Werder Bremen vs Borussia M\u00f6nchengladbach",
-      "pick": "SV Werder Bremen Win",
-      "odds": 2.04,
-      "actual_score": "3-3",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "575408",
-      "date": "2026-11-25",
-      "league": "UEFA Champions League",
-      "match": "Paris Saint-Germain FC vs AS Roma",
-      "pick": "Paris Saint-Germain FC Win",
-      "odds": 1.64,
-      "actual_score": "2-2",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "575412",
-      "date": "2026-11-25",
-      "league": "UEFA Champions League",
-      "match": "FK Shakhtar Donetsk vs Fenerbah\u00e7e SK",
-      "pick": "FK Shakhtar Donetsk Win",
-      "odds": 2.04,
-      "actual_score": "0-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "575406",
-      "date": "2026-11-25",
-      "league": "UEFA Champions League",
-      "match": "FC Internazionale Milano vs VfB Stuttgart",
-      "pick": "FC Internazionale Milano Win",
-      "odds": 1.64,
-      "actual_score": "2-0",
-      "status": "WON",
-      "profit_units": 0.64
-    },
-    {
-      "id": "575410",
-      "date": "2026-11-25",
-      "league": "UEFA Champions League",
-      "match": "Lille OSC vs FC Bayern M\u00fcnchen",
-      "pick": "FC Bayern M\u00fcnchen Win",
-      "odds": 2.14,
-      "actual_score": "2-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "575407",
-      "date": "2026-11-25",
-      "league": "UEFA Champions League",
-      "match": "Club Atl\u00e9tico de Madrid vs Viking FK",
-      "pick": "Club Atl\u00e9tico de Madrid Win",
-      "odds": 2.04,
-      "actual_score": "2-0",
       "status": "WON",
       "profit_units": 1.04
     }
