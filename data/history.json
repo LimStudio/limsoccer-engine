@@ -1,12 +1,56 @@
 {
   "stats": {
-    "total_picks": 191,
-    "wins": 92,
-    "losses": 99,
+    "total_picks": 195,
+    "wins": 94,
+    "losses": 101,
     "win_rate": 48.2,
-    "roi_units": -12.45
+    "roi_units": -12.77
   },
   "graded_matches": [
+    {
+      "id": "564780",
+      "date": "2026-12-13",
+      "league": "Primera Division",
+      "match": "Real Madrid CF vs CA Osasuna",
+      "pick": "Real Madrid CF Win",
+      "odds": 1.64,
+      "actual_score": "5-0",
+      "status": "WON",
+      "profit_units": 0.64
+    },
+    {
+      "id": "559594",
+      "date": "2026-12-13",
+      "league": "Ligue 1",
+      "match": "Olympique Lyonnais vs Olympique de Marseille",
+      "pick": "Olympique Lyonnais Win",
+      "odds": 2.04,
+      "actual_score": "1-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "558489",
+      "date": "2026-12-13",
+      "league": "Serie A",
+      "match": "SSC Napoli vs AC Milan",
+      "pick": "SSC Napoli Win",
+      "odds": 2.44,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560683",
+      "date": "2026-12-13",
+      "league": "Premier League",
+      "match": "Crystal Palace FC vs Manchester United FC",
+      "pick": "Crystal Palace FC Win",
+      "odds": 2.04,
+      "actual_score": "2-1",
+      "status": "WON",
+      "profit_units": 1.04
+    },
     {
       "id": "564785",
       "date": "2026-12-12",
@@ -1062,50 +1106,6 @@
       "actual_score": "0-1",
       "status": "LOST",
       "profit_units": -1.0
-    },
-    {
-      "id": "564765",
-      "date": "2026-11-27",
-      "league": "Primera Division",
-      "match": "Levante UD vs Real Racing Club de Santander",
-      "pick": "Levante UD Win",
-      "odds": 2.04,
-      "actual_score": "1-3",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "560658",
-      "date": "2026-11-27",
-      "league": "Premier League",
-      "match": "Nottingham Forest FC vs Chelsea FC",
-      "pick": "Nottingham Forest FC Win",
-      "odds": 2.44,
-      "actual_score": "3-2",
-      "status": "WON",
-      "profit_units": 1.44
-    },
-    {
-      "id": "558515",
-      "date": "2026-11-27",
-      "league": "Serie A",
-      "match": "Venezia FC vs Bologna FC 1909",
-      "pick": "Venezia FC Win",
-      "odds": 2.04,
-      "actual_score": "0-0",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "559616",
-      "date": "2026-11-27",
-      "league": "Ligue 1",
-      "match": "Stade Brestois 29 vs Paris FC",
-      "pick": "Stade Brestois 29 Win",
-      "odds": 2.04,
-      "actual_score": "1-0",
-      "status": "WON",
-      "profit_units": 1.04
     }
   ]
 }
