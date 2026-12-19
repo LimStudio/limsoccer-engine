@@ -1,12 +1,45 @@
 {
   "stats": {
-    "total_picks": 195,
-    "wins": 94,
-    "losses": 101,
-    "win_rate": 48.2,
-    "roi_units": -12.77
+    "total_picks": 198,
+    "wins": 96,
+    "losses": 102,
+    "win_rate": 48.5,
+    "roi_units": -11.99
   },
   "graded_matches": [
+    {
+      "id": "558486",
+      "date": "2026-12-18",
+      "league": "Serie A",
+      "match": "US Lecce vs FC Internazionale Milano",
+      "pick": "FC Internazionale Milano Win",
+      "odds": 2.14,
+      "actual_score": "1-5",
+      "status": "WON",
+      "profit_units": 1.14
+    },
+    {
+      "id": "565894",
+      "date": "2026-12-18",
+      "league": "Bundesliga",
+      "match": "FC Bayern M\u00fcnchen vs SV Werder Bremen",
+      "pick": "FC Bayern M\u00fcnchen Win",
+      "odds": 1.64,
+      "actual_score": "2-0",
+      "status": "WON",
+      "profit_units": 0.64
+    },
+    {
+      "id": "558482",
+      "date": "2026-12-18",
+      "league": "Serie A",
+      "match": "Frosinone Calcio vs SS Lazio",
+      "pick": "Frosinone Calcio Win",
+      "odds": 2.04,
+      "actual_score": "2-6",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
     {
       "id": "564780",
       "date": "2026-12-13",
@@ -1073,39 +1106,6 @@
       "actual_score": "2-1",
       "status": "WON",
       "profit_units": 1.04
-    },
-    {
-      "id": "565874",
-      "date": "2026-11-28",
-      "league": "Bundesliga",
-      "match": "Hamburger SV vs FC Bayern M\u00fcnchen",
-      "pick": "FC Bayern M\u00fcnchen Win",
-      "odds": 2.14,
-      "actual_score": "0-0",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "558513",
-      "date": "2026-11-28",
-      "league": "Serie A",
-      "match": "Frosinone Calcio vs Parma Calcio 1913",
-      "pick": "Frosinone Calcio Win",
-      "odds": 2.04,
-      "actual_score": "3-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "564760",
-      "date": "2026-11-28",
-      "league": "Primera Division",
-      "match": "Real Betis Balompi\u00e9 vs Rayo Vallecano de Madrid",
-      "pick": "Real Betis Balompi\u00e9 Win",
-      "odds": 2.04,
-      "actual_score": "0-1",
-      "status": "LOST",
-      "profit_units": -1.0
     }
   ]
 }
