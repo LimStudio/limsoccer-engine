@@ -1,64 +1,8 @@
 {
-  "updated_at": "2026-12-21T11:18:35.107491Z",
-  "today_date": "2026-12-21",
-  "total_matches": 12,
+  "updated_at": "2026-12-22T10:53:31.618679Z",
+  "today_date": "2026-12-22",
+  "total_matches": 10,
   "matches": [
-    {
-      "id": 560701,
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "league": "Premier League",
-      "date": "2026-12-21",
-      "kickoff_utc": "2026-12-21T20:00:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 46.3,
-        "draw_prob": 25.3,
-        "away_win_prob": 28.4,
-        "over_25_prob": 50.9,
-        "btts_prob": 53.6,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.16
-      },
-      "consensus": {
-        "pick": "Chelsea FC Win",
-        "confidence": 46.3,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.16,
-        "market_odds": 2.07,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.16 goals, giving Chelsea FC Win a 46.3% probability edge."
-      }
-    },
-    {
-      "id": 564788,
-      "home": "Athletic Club",
-      "away": "Real Betis Balompi\u00e9",
-      "league": "Primera Division",
-      "date": "2026-12-21",
-      "kickoff_utc": "2026-12-21T20:00:00Z",
-      "is_today": true,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "Athletic Club Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Athletic Club Win a 47.1% probability edge."
-      }
-    },
     {
       "id": 560702,
       "home": "Aston Villa FC",
@@ -85,34 +29,6 @@
         "market_odds": 1.78,
         "is_value_bet": false,
         "ai_preview": "Poisson xG models project 1.75 vs 1.01 goals, giving Aston Villa FC Win a 54.2% probability edge."
-      }
-    },
-    {
-      "id": 560708,
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
-      "league": "Premier League",
-      "date": "2026-12-26",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "is_today": false,
-      "stats": {
-        "home_win_prob": 47.1,
-        "draw_prob": 25.4,
-        "away_win_prob": 27.5,
-        "over_25_prob": 50.0,
-        "btts_prob": 52.7,
-        "projected_score": "1-1",
-        "xg_home": 1.55,
-        "xg_away": 1.12
-      },
-      "consensus": {
-        "pick": "Fulham FC Win",
-        "confidence": 47.1,
-        "risk_tier": "Balanced",
-        "fair_odds": 2.12,
-        "market_odds": 2.04,
-        "is_value_bet": false,
-        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Fulham FC Win a 47.1% probability edge."
       }
     },
     {
@@ -197,6 +113,34 @@
         "market_odds": 2.04,
         "is_value_bet": false,
         "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Everton FC Win a 47.1% probability edge."
+      }
+    },
+    {
+      "id": 560708,
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "date": "2026-12-26",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "is_today": false,
+      "stats": {
+        "home_win_prob": 47.1,
+        "draw_prob": 25.4,
+        "away_win_prob": 27.5,
+        "over_25_prob": 50.0,
+        "btts_prob": 52.7,
+        "projected_score": "1-1",
+        "xg_home": 1.55,
+        "xg_away": 1.12
+      },
+      "consensus": {
+        "pick": "Fulham FC Win",
+        "confidence": 47.1,
+        "risk_tier": "Balanced",
+        "fair_odds": 2.12,
+        "market_odds": 2.04,
+        "is_value_bet": false,
+        "ai_preview": "Poisson xG models project 1.55 vs 1.12 goals, giving Fulham FC Win a 47.1% probability edge."
       }
     },
     {
