@@ -1,12 +1,89 @@
 {
   "stats": {
-    "total_picks": 234,
-    "wins": 116,
-    "losses": 118,
-    "win_rate": 49.6,
-    "roi_units": -8.61
+    "total_picks": 241,
+    "wins": 119,
+    "losses": 122,
+    "win_rate": 49.4,
+    "roi_units": -9.53
   },
   "graded_matches": [
+    {
+      "id": "560707",
+      "date": "2026-12-26",
+      "league": "Premier League",
+      "match": "Newcastle United FC vs Manchester City FC",
+      "pick": "Manchester City FC Win",
+      "odds": 2.52,
+      "actual_score": "1-2",
+      "status": "WON",
+      "profit_units": 1.52
+    },
+    {
+      "id": "560710",
+      "date": "2026-12-26",
+      "league": "Premier League",
+      "match": "Hull City AFC vs Liverpool FC",
+      "pick": "Liverpool FC Win",
+      "odds": 2.14,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560705",
+      "date": "2026-12-26",
+      "league": "Premier League",
+      "match": "Everton FC vs Sunderland AFC",
+      "pick": "Everton FC Win",
+      "odds": 2.04,
+      "actual_score": "0-2",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560709",
+      "date": "2026-12-26",
+      "league": "Premier League",
+      "match": "Tottenham Hotspur FC vs AFC Bournemouth",
+      "pick": "Tottenham Hotspur FC Win",
+      "odds": 1.78,
+      "actual_score": "1-0",
+      "status": "WON",
+      "profit_units": 0.78
+    },
+    {
+      "id": "560711",
+      "date": "2026-12-26",
+      "league": "Premier League",
+      "match": "Ipswich Town FC vs Brentford FC",
+      "pick": "Ipswich Town FC Win",
+      "odds": 2.04,
+      "actual_score": "0-0",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560708",
+      "date": "2026-12-26",
+      "league": "Premier League",
+      "match": "Fulham FC vs Brighton & Hove Albion FC",
+      "pick": "Fulham FC Win",
+      "odds": 2.04,
+      "actual_score": "0-4",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560702",
+      "date": "2026-12-26",
+      "league": "Premier League",
+      "match": "Aston Villa FC vs Leeds United FC",
+      "pick": "Aston Villa FC Win",
+      "odds": 1.78,
+      "actual_score": "2-0",
+      "status": "WON",
+      "profit_units": 0.78
+    },
     {
       "id": "564788",
       "date": "2026-12-21",
@@ -1029,83 +1106,6 @@
       "actual_score": "2-1",
       "status": "WON",
       "profit_units": 0.78
-    },
-    {
-      "id": "560670",
-      "date": "2026-12-02",
-      "league": "Premier League",
-      "match": "Newcastle United FC vs Manchester United FC",
-      "pick": "Newcastle United FC Win",
-      "odds": 1.78,
-      "actual_score": "2-1",
-      "status": "WON",
-      "profit_units": 0.78
-    },
-    {
-      "id": "560667",
-      "date": "2026-12-02",
-      "league": "Premier League",
-      "match": "Brentford FC vs Arsenal FC",
-      "pick": "Arsenal FC Win",
-      "odds": 2.14,
-      "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "560671",
-      "date": "2026-12-02",
-      "league": "Premier League",
-      "match": "AFC Bournemouth vs Brighton & Hove Albion FC",
-      "pick": "AFC Bournemouth Win",
-      "odds": 2.04,
-      "actual_score": "0-0",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "560664",
-      "date": "2026-12-02",
-      "league": "Premier League",
-      "match": "Hull City AFC vs Nottingham Forest FC",
-      "pick": "Hull City AFC Win",
-      "odds": 2.04,
-      "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "560663",
-      "date": "2026-12-02",
-      "league": "Premier League",
-      "match": "Liverpool FC vs Sunderland AFC",
-      "pick": "Liverpool FC Win",
-      "odds": 1.64,
-      "actual_score": "2-1",
-      "status": "WON",
-      "profit_units": 0.64
-    },
-    {
-      "id": "560665",
-      "date": "2026-12-02",
-      "league": "Premier League",
-      "match": "Chelsea FC vs Crystal Palace FC",
-      "pick": "Chelsea FC Win",
-      "odds": 1.78,
-      "actual_score": "2-1",
-      "status": "WON",
-      "profit_units": 0.78
-    },
-    {
-      "id": "560669",
-      "date": "2026-12-02",
-      "league": "Premier League",
-      "match": "Manchester City FC vs Leeds United FC",
-      "pick": "Manchester City FC Win",
-      "odds": 1.64,
-      "actual_score": "2-0",
-      "status": "WON",
-      "profit_units": 0.64
     }
   ]
 }
