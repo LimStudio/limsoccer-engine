@@ -1,12 +1,45 @@
 {
   "stats": {
-    "total_picks": 241,
-    "wins": 119,
-    "losses": 122,
-    "win_rate": 49.4,
-    "roi_units": -9.53
+    "total_picks": 244,
+    "wins": 120,
+    "losses": 124,
+    "win_rate": 49.2,
+    "roi_units": -10.49
   },
   "graded_matches": [
+    {
+      "id": "560704",
+      "date": "2026-12-27",
+      "league": "Premier League",
+      "match": "Crystal Palace FC vs Arsenal FC",
+      "pick": "Arsenal FC Win",
+      "odds": 2.14,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560703",
+      "date": "2026-12-27",
+      "league": "Premier League",
+      "match": "Manchester United FC vs Nottingham Forest FC",
+      "pick": "Manchester United FC Win",
+      "odds": 2.04,
+      "actual_score": "2-0",
+      "status": "WON",
+      "profit_units": 1.04
+    },
+    {
+      "id": "560706",
+      "date": "2026-12-27",
+      "league": "Premier League",
+      "match": "Coventry City FC vs Chelsea FC",
+      "pick": "Coventry City FC Win",
+      "odds": 2.44,
+      "actual_score": "1-3",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
     {
       "id": "560707",
       "date": "2026-12-26",
@@ -1073,39 +1106,6 @@
       "actual_score": "1-0",
       "status": "WON",
       "profit_units": 0.64
-    },
-    {
-      "id": "560662",
-      "date": "2026-12-03",
-      "league": "Premier League",
-      "match": "Tottenham Hotspur FC vs Fulham FC",
-      "pick": "Tottenham Hotspur FC Win",
-      "odds": 1.78,
-      "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "564857",
-      "date": "2026-12-02",
-      "league": "Primera Division",
-      "match": "FC Barcelona vs Club Atl\u00e9tico de Madrid",
-      "pick": "FC Barcelona Win",
-      "odds": 1.64,
-      "actual_score": "2-1",
-      "status": "WON",
-      "profit_units": 0.64
-    },
-    {
-      "id": "560666",
-      "date": "2026-12-02",
-      "league": "Premier League",
-      "match": "Aston Villa FC vs Everton FC",
-      "pick": "Aston Villa FC Win",
-      "odds": 1.78,
-      "actual_score": "2-1",
-      "status": "WON",
-      "profit_units": 0.78
     }
   ]
 }
