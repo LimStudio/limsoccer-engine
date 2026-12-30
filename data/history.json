@@ -1,12 +1,45 @@
 {
   "stats": {
-    "total_picks": 244,
+    "total_picks": 247,
     "wins": 120,
-    "losses": 124,
-    "win_rate": 49.2,
-    "roi_units": -10.49
+    "losses": 127,
+    "win_rate": 48.6,
+    "roi_units": -13.49
   },
   "graded_matches": [
+    {
+      "id": "560720",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "match": "Everton FC vs Manchester City FC",
+      "pick": "Manchester City FC Win",
+      "odds": 2.14,
+      "actual_score": "0-0",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560719",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "match": "Tottenham Hotspur FC vs Brighton & Hove Albion FC",
+      "pick": "Tottenham Hotspur FC Win",
+      "odds": 1.78,
+      "actual_score": "1-1",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
+    {
+      "id": "560716",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "match": "Hull City AFC vs Leeds United FC",
+      "pick": "Hull City AFC Win",
+      "odds": 2.04,
+      "actual_score": "0-5",
+      "status": "LOST",
+      "profit_units": -1.0
+    },
     {
       "id": "560704",
       "date": "2026-12-27",
@@ -1073,39 +1106,6 @@
       "actual_score": "2-2",
       "status": "LOST",
       "profit_units": -1.0
-    },
-    {
-      "id": "559609",
-      "date": "2026-12-04",
-      "league": "Ligue 1",
-      "match": "Toulouse FC vs Paris Saint-Germain FC",
-      "pick": "Paris Saint-Germain FC Win",
-      "odds": 2.14,
-      "actual_score": "0-2",
-      "status": "WON",
-      "profit_units": 1.14
-    },
-    {
-      "id": "558502",
-      "date": "2026-12-04",
-      "league": "Serie A",
-      "match": "Bologna FC 1909 vs AS Roma",
-      "pick": "Bologna FC 1909 Win",
-      "odds": 2.04,
-      "actual_score": "1-0",
-      "status": "WON",
-      "profit_units": 1.04
-    },
-    {
-      "id": "565882",
-      "date": "2026-12-04",
-      "league": "Bundesliga",
-      "match": "FC Bayern M\u00fcnchen vs SC Paderborn 07",
-      "pick": "FC Bayern M\u00fcnchen Win",
-      "odds": 1.64,
-      "actual_score": "1-0",
-      "status": "WON",
-      "profit_units": 0.64
     }
   ]
 }
