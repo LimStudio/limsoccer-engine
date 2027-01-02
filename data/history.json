@@ -1,12 +1,23 @@
 {
   "stats": {
-    "total_picks": 254,
-    "wins": 123,
+    "total_picks": 255,
+    "wins": 124,
     "losses": 131,
-    "win_rate": 48.4,
-    "roi_units": -13.79
+    "win_rate": 48.6,
+    "roi_units": -12.75
   },
   "graded_matches": [
+    {
+      "id": "560724",
+      "date": "2027-01-01",
+      "league": "Premier League",
+      "match": "Leeds United FC vs Everton FC",
+      "pick": "Leeds United FC Win",
+      "odds": 2.04,
+      "actual_score": "3-1",
+      "status": "WON",
+      "profit_units": 1.04
+    },
     {
       "id": "560718",
       "date": "2026-12-30",
@@ -1093,17 +1104,6 @@
       "pick": "Real Madrid CF Win",
       "odds": 2.14,
       "actual_score": "1-1",
-      "status": "LOST",
-      "profit_units": -1.0
-    },
-    {
-      "id": "565876",
-      "date": "2026-12-06",
-      "league": "Bundesliga",
-      "match": "FC Schalke 04 vs Borussia Dortmund",
-      "pick": "FC Schalke 04 Win",
-      "odds": 2.44,
-      "actual_score": "0-1",
       "status": "LOST",
       "profit_units": -1.0
     }
